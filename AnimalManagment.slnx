@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="AnimalManagment.Admin.API/AnimalManagment.Admin.API.csproj" Id="d4bdd6a4-448e-486c-9d12-e0661d02cc62" />
+  <Project Path="AnimalManagment.API/AnimalManagment.API.csproj" />
+  <Project Path="AnimalManagment.Application/AnimalManagment.Application.csproj" Id="9d0a0378-740f-4463-9aae-72753bd3ceee" />
+  <Project Path="AnimalManagment.Authentication.API/AnimalManagment.Authentication.API.csproj" Id="44eec6b5-20fe-4e0f-bf57-1a51b93d8ae0" />
+  <Project Path="AnimalManagment.Domain/AnimalManagment.Domain.csproj" />
+  <Project Path="AnimalManagment.EnumTranslation.API/AnimalManagment.EnumTranslation.API.csproj" Id="16c48fdf-c358-409f-a037-cb7182dcd217" />
+  <Project Path="AnimalManagment.Infrastructure/AnimalManagment.Infrastructure.csproj" />
+  <Project Path="AnimalManagment.User.API/AnimalManagment.User.API.csproj" Id="31b5b4d2-78ff-466d-8b35-85364d047f2e" />
+  <Project Path="AnimalManagment.WPF/AnimalManagment.WPF.csproj" Id="5afd8d6e-4d81-4654-b4ca-ebbf482d5ade" />
+</Solution>

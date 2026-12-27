@@ -1,0 +1,31 @@
+﻿<Window x:Class="AnimalManagment.WPF.Views.ReopenAnimalWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Reopen Animal"
+        Height="250"
+        Width="400"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <Grid Margin="25">
+        <StackPanel VerticalAlignment="Center">
+
+            <TextBlock Text="Reopen Animal"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,25"/>
+
+            <TextBlock Text="Enter Animal ID:"/>
+
+            <TextBox x:Name="AnimalIdTextBox"
+                     Height="30"
+                     Margin="0,8,0,20"/>
+
+            <Button Content="Reopen Animal"
+                    Height="35"
+                    Click="ReopenButton_Click"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,72 @@
+﻿<Window x:Class="AnimalManagment.WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Animal Management"
+        Height="600"
+        Width="1000"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="CanResize">
+
+    <Grid Background="#F3F4F6">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0"
+                Background="#2563EB"
+                Padding="20">
+
+            <Grid>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Animal Management"
+                           FontSize="23"
+                           FontWeight="Bold"
+                           Foreground="White"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock x:Name="WelcomeTextBlock"
+                           Grid.Column="1"
+                           Foreground="White"
+                           FontSize="15"
+                           VerticalAlignment="Center"
+                           Margin="0,0,25,0"/>
+
+                <Button Grid.Column="2"
+                        Content="Logout"
+                        Width="90"
+                        Height="35"
+                        Background="White"
+                        Foreground="#2563EB"
+                        FontWeight="Bold"
+                        BorderThickness="0"
+                        Cursor="Hand"
+                        Click="LogoutButton_Click"/>
+
+            </Grid>
+
+        </Border>
+
+        <!-- Main Content -->
+        <Grid Grid.Row="1">
+
+            <TextBlock Text="Welcome to Animal Management System"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       Foreground="#1F2937"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"/>
+
+        </Grid>
+
+    </Grid>
+
+</Window>
